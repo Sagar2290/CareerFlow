@@ -1,16 +1,30 @@
 {
-  "projectName": "start-app",
+  "projectName": "job-tracker",
   "mode": "file-router",
   "typescript": true,
+  "packageManager": "bun",
+  "includeExamples": true,
   "tailwind": true,
-  "packageManager": "pnpm",
-  "addOnOptions": {},
-  "git": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "postgresql"
+    }
+  },
+  "envVarValues": {},
+  "git": false,
+  "install": true,
+  "routerOnly": false,
   "version": 1,
-  "framework": "react-cra",
+  "addOns": true,
+  "intent": true,
+  "framework": "react",
   "chosenAddOns": [
-    "eslint",
     "nitro",
-    "start"
+    "neon",
+    "tanstack-query",
+    "better-auth",
+    "shadcn",
+    "drizzle",
+    "form"
   ]
 }
